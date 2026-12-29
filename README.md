@@ -26,10 +26,12 @@ Important Commands
 
 # 1. Check firewalld
 sudo systemctl enable --now firewalld
+
 sudo systemctl status firewalld
 
 # 2. Disable UFW
 sudo ufw disable
+
 sudo systemctl disable --now ufw
 
 # 3. Install firewalld
@@ -37,7 +39,9 @@ sudo apt install firewalld -y
 
 # 4. Inspect zones
 sudo firewall-cmd --get-zones
+
 sudo firewall-cmd --get-default-zone
+
 sudo firewall-cmd --get-active-zones
 
 # 5. Add SSH permanently
@@ -54,6 +58,7 @@ sudo firewall-cmd --permanent --zone=public --add-port=8080/tcp
 
 # 9. Remove HTTP and TCP 8080 temporarily
 sudo firewall-cmd --zone=public --remove-service=http
+
 sudo firewall-cmd --zone=public --remove-port=8080/tcp
 
 # 10. Reload firewall

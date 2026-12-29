@@ -38,9 +38,9 @@ sudo systemctl enable --now firewalld
 sudo systemctl status firewalld
 
 # 2. Disable UFW
-sudo ufw disable
-
 sudo systemctl disable --now ufw
+
+sudo systemctl status ufw
 
 # 3. Install firewalld
 sudo apt install firewalld -y

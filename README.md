@@ -1,6 +1,7 @@
 #Firewall Management with Firewalld
 
-• Objectives 
+#Objectives 
+
 # Manage the firewalld Service Lifecycle across RHEL and Ubuntu 
 # Inspect, Identify, and Manage Network Trust Zones 
 # Configure Service and Port Ingress Rules 
@@ -8,6 +9,7 @@
 # Execute System Rule Reloads and Post-Configuration Audits
 
 #Problem: Dynamic Ingress Traffic Control & Perimeter Hardening:- 
+
 Scenario: As a Systems Administrator, you are tasked with securing edge infrastructure nodes 
 running both Red Hat Enterprise Linux and Ubuntu Linux. You must establish standard perimeter 
 firewalls, permit essential web and custom application ports, strip unauthorized ingress service 
@@ -15,6 +17,7 @@ exceptions, and ensure all security policies persist across system reboots.
 
 
 Final Firewall Baseline
+
 Service   	Port    	Status  
 
 SSH       	22	      Allowed

@@ -14,11 +14,11 @@ firewalls, permit essential web and custom application ports, strip unauthorized
 exceptions, and ensure all security policies persist across system reboots.
 
 
-#Final Firewall Baseline
+Final Firewall Baseline
 Service	Port	Status
-SSH	22	Allowed
-HTTP	80	Allowed
-HTTPS	443	Allowed
+SSH   	22	  Allowed
+HTTP  	80	  Allowed
+HTTPS  	443	   Allowed
 Custom Application	8080/TCP	Allowed
 
 
